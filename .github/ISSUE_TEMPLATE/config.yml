@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/castros-labs/castros-hub/security/advisories/new
+    about: Report security problems privately, never in a public issue.
+  - name: Architecture and requirements
+    url: https://github.com/castros-labs/castros-hub/tree/main/docs
+    about: Read the specification before proposing a change.

@@ -1,0 +1,38 @@
+name: Feature idea
+description: A new capability or an improvement
+title: "feat: "
+labels: ["type: feature", "status: triage"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - castros-hub (web back-office)
+        - castros-finance (app)
+        - castros-tech (app)
+        - castros-test (APK or /check)
+        - Several / whole ecosystem
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      description: "Como dono, quero … para …"
+      placeholder: "Como dono, quero … para …"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Concrete examples with numbers are the most useful
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints
+      options:
+        - label: Keeps the running cost at 0 € per month
+        - label: Works offline (or explains why it cannot)
+        - label: Uses no real personal data in examples

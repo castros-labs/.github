@@ -1,0 +1,55 @@
+name: Bug report
+description: Something does not work as specified
+title: "fix: "
+labels: ["type: bug", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Do not include real personal data** (names, phone numbers, account numbers, unlock codes). For security problems use *Security → Report a vulnerability* instead.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - castros-hub (web back-office)
+        - castros-finance (app)
+        - castros-tech (app)
+        - castros-test (APK)
+        - castros-test (/check web)
+        - Contracts / test vectors
+        - CI/CD or automation
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: App version (Settings → Sobre) or commit SHA
+      placeholder: "1.2.0"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual
+      description: Link the requirement (e.g. RF-FIN-23) or Gherkin scenario if you know it
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / browser
+      placeholder: "Fabricante A Modelo X1, Android 14 · or Chrome 131 on Windows"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove any personal data first
