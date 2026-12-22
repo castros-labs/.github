@@ -12,6 +12,7 @@ body:
         - castros-finance (app)
         - castros-tech (app)
         - castros-test (APK or /check)
+        - castros-site
         - Several / whole ecosystem
     validations:
       required: true
