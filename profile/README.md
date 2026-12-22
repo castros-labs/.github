@@ -17,7 +17,7 @@ A web back-office, three Flutter apps and a public site that share one set of JS
 | 💶 | **[castros-finance](https://github.com/castros-labs/castros-finance)** | Personal finance app: quick add in ≤ 3 taps, learning categoriser, credit-card cycles, Round Up, savings challenge, ETFs, net worth |
 | 🔧 | **[castros-tech](https://github.com/castros-labs/castros-tech)** | Repair-hobby app: work orders, quotes with a fair margin algorithm and competitor comparison, part orders, supplier warranty claims, referrals, isolated accounting |
 | 🩺 | **[castros-test](https://github.com/castros-labs/castros-test)** | Offline hardware diagnostics for clients' devices (Android APK + `/check` web version for iPhone, iPad and laptops). The report leaves the device only as a QR code |
-| 🌐 | **[castros-site](https://github.com/castros-labs/castros-site)** | Public site of the repair hobby (Astro, static, Portuguese and English, no cookies): services, prices, contacts, free quote requests, repair tracking and reviews, all managed from the Hub |
+| 🌐 | **[castros-site](https://github.com/castros-labs/castros-site)** | Public site of the repair hobby (Astro, static, Portuguese and English, no cookies): services, prices, contacts, messages, free quote requests, repair tracking and reviews, all managed from the Hub |
 
 ```mermaid
 flowchart LR
@@ -65,12 +65,12 @@ flowchart LR
 
 | | Hub (cross-cutting) | Finance | Tech | Test | Site | Total |
 |---|---|---|---|---|---|---|
-| User stories | 17 | 32 | 33 | 27 | 16 | **125** |
-| Functional requirements | 54 | 87 | 97 | 72 | 42 | **352** |
-| Gherkin scenarios | — | 31 | 64 | 30 | 20 | **145** |
+| User stories | 18 | 32 | 33 | 27 | 17 | **127** |
+| Functional requirements | 55 | 87 | 97 | 72 | 44 | **355** |
+| Gherkin scenarios | — | 31 | 64 | 30 | 25 | **150** |
 | Mermaid diagrams | 35 | 19 | 18 | 10 | 2 | **84** |
 
-Plus 32 non-functional requirements, 15 ADRs, 10 JSON Schema contracts and 18 shared test-vector files.
+Plus 32 non-functional requirements, 16 ADRs, 11 JSON Schema contracts and 18 shared test-vector files.
 
 ## Where to start
 
