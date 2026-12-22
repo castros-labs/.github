@@ -17,6 +17,7 @@ body:
         - castros-tech (app)
         - castros-test (APK)
         - castros-test (/check web)
+        - castros-site
         - Contracts / test vectors
         - CI/CD or automation
     validations:
