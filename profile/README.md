@@ -67,10 +67,10 @@ flowchart LR
 |---|---|---|---|---|---|---|
 | User stories | 18 | 32 | 33 | 27 | 17 | **127** |
 | Functional requirements | 55 | 87 | 97 | 72 | 44 | **355** |
-| Gherkin scenarios | — | 37 | 64 | 30 | 25 | **156** |
+| Gherkin scenarios | — | 44 | 64 | 30 | 25 | **163** |
 | Mermaid diagrams | 35 | 19 | 18 | 10 | 2 | **84** |
 
-Plus 32 non-functional requirements, 16 ADRs, 11 JSON Schema contracts and 19 shared test-vector files.
+Plus 32 non-functional requirements, 16 ADRs, 11 JSON Schema contracts and 20 shared test-vector files.
 
 ## Where to start
 
