@@ -66,8 +66,8 @@ flowchart LR
 | | Hub (cross-cutting) | Finance | Tech | Test | Site | Total |
 |---|---|---|---|---|---|---|
 | User stories | 18 | 32 | 33 | 27 | 17 | **127** |
-| Functional requirements | 55 | 87 | 97 | 72 | 44 | **355** |
-| Gherkin scenarios | — | 80 | 64 | 30 | 25 | **199** |
+| Functional requirements | 55 | 89 | 97 | 72 | 44 | **357** |
+| Gherkin scenarios | — | 84 | 64 | 30 | 25 | **203** |
 | Mermaid diagrams | 35 | 19 | 18 | 10 | 2 | **84** |
 
 Plus 32 non-functional requirements, 16 ADRs, 12 JSON Schema contracts and 22 shared test-vector files.
